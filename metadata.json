@@ -1,0 +1,6 @@
+{
+  "name": "SpeakMaster AI",
+  "description": "AI English Speaking Tutor for Hindi and Hinglish speakers with real-time voice conversation, pronunciation and grammar feedback, daily 10-minute lessons, vocabulary builder, and Hindi-to-English translation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
